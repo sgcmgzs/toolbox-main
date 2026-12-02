@@ -49,7 +49,7 @@
 
 系统优化|WebView2|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/oVx4tANz| 154.0.4258.48-x64
 
-系统优化|一键重启进入BIOS|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/l6wBUXsG&auth=jgVisDQe8l5uza0fXDdLwNH7Wgazn%2BKNtSCIeuQDcDn0kW7qAwq0xzaoSl3UkE7G8QC8P4B1HYDZiUQ2RhzJrLSsEJa7VBeHWyiycc28mro%3D|系统维护
+系统优化|一键重启进入BIOS|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/l6wBUXsG|系统维护
 
 系统优化|浏览器清理|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/c4x8PUQc|浏览器清理重置【洋芋特制版】
 
@@ -243,5 +243,5 @@
 
 常规软件|软件下载工具箱|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/I9xpdnM2|常用软件下载工具箱
 
-常规软件装机工具箱|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/qKxpeZkK|装机工具箱
+常规软件|装机工具箱|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/qKxpeZkK|装机工具箱
 

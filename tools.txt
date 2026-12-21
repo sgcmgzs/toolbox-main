@@ -43,7 +43,7 @@
 
 系统优化|关闭实时防护|https://189.qaiu.top/x/baccqjdd| 关闭系统杀毒
 
-系统优化|装机清理|https://189.qaiu.top/x/zadvyszf
+系统优化|装机清理|https://189.qaiu.top/x/zadvyszf|PE装机清理
 
 系统优化|小米应用商店|https://189.qaiu.top/x/qorvdbwy| 一站式软件下载
 
@@ -63,18 +63,18 @@
 
 清理分区|WiseCare365 Pro|https://189.qaiu.top/x/dalodfrg|清理垃圾和注册表
 
-清理分区|wiztree文件扫描|https://189.qaiu.top/x/whndloks
+清理分区|wiztree文件扫描|https://189.qaiu.top/x/whndloks|全盘搜索
 
-清理分区|Uninstall_Tool|https://189.qaiu.top/x/mtlttvwy清理软件
+清理分区|Uninstall_Tool|https://189.qaiu.top/x/mtlttvwy|清理软件
 
 清理分区|softCnKiller流氓查找|https://189.qaiu.top/x/oknmtlum|流氓查找清理
 
 清理分区|奥梅分区助手|https://189.qaiu.top/x/cspcqtpn|v10.12.1_x64_单文件技术员精简版
 
-清理分区|DiskGenius-Pro|https://189.qaiu.top/x/veqchlfx
-清理分区|C盘清理精灵|https://189.qaiu.top/x/hczhpyus深度清理
+清理分区|DiskGenius-Pro|https://189.qaiu.top/x/veqchlfx|分区格盘
+清理分区|C盘清理精灵|https://189.qaiu.top/x/hczhpyus|深度清理
 
-清理分区|BC卸载工具|https://189.qaiu.top/x/pfyndfqp备用清理
+清理分区|BC卸载工具|https://189.qaiu.top/x/pfyndfqp|备用清理
 
 清理分区|WMO内存优化|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/Z7wCBj5d&auth=jgVisDQe8l5uza0fXDdLwNH7Wgazn%2BKNtSCIeuQDcDn0kW7qAwq0xzaoSl3UkE7G8QC8P4B1HYDZiUQ2RhzJrLSsEJa7VBeHWyiycc28mro%3D|内存清理4.2.0.123 x64 单文件版
 
@@ -89,23 +89,23 @@
 
 桌面美化|巨应壁纸 3.0|https://189.qaiu.top/x/oxygnczc|V3.0
 
-桌面美化|巨应壁纸2_2.6.3.0|https://189.qaiu.top/x/muhfovzy |2.6.3.0
+桌面美化|巨应壁纸2_2.6.3.0|https://189.qaiu.top/x/muhfovzy|2.6.3.0
 
-桌面美化|网易千千壁纸| https://189.qaiu.top/x/panqkrmc |1.4.1.11
+桌面美化|网易千千壁纸|https://189.qaiu.top/x/panqkrmc|1.4.1.11
 
-桌面美化|TranslucentTB|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/R1zMgxUv |透明栏
+桌面美化|TranslucentTB|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/R1zMgxUv|透明栏
 
-桌面美化|CTM 透明工具|https://189.qaiu.top/x/fgcvnbqx |系统设置 备用透明
+桌面美化|CTM 透明工具|https://189.qaiu.top/x/fgcvnbqx|系统设置 备用透明
 
-桌面美化|雨滴插件包|https://189.qaiu.top/x/gecovmif |浏览器插件 雨滴皮肤 静态壁纸
+桌面美化|雨滴插件包|https://189.qaiu.top/x/gecovmif|浏览器插件 雨滴皮肤 静态壁纸
 
-桌面美化|图标库|zip	https://189.qaiu.top/x/astjfozh |dock栏图标修复库
+桌面美化|图标库|https://189.qaiu.top/x/astjfozh|dock栏图标修复库
 
-桌面美化|鼠标美化|https://189.qaiu.top/x/zmhevrux |鼠标皮肤美化
+桌面美化|鼠标美化|https://189.qaiu.top/x/zmhevrux|鼠标皮肤美化
 
-桌面美化|一键美化|https://189.qaiu.top/x/oyierkaz |一键时间音频条、DOCK\透明栏 
+桌面美化|一键美化|https://189.qaiu.top/x/oyierkaz|一键时间音频条、DOCK\透明栏 
 
-桌面美化|美化重置壁纸版https://189.qaiu.top/x/saamqvsv |一键时间音频条、DOCK\透明栏、巨应壁纸3
+桌面美化|美化重置壁纸版|https://189.qaiu.top/x/saamqvsv|一键时间音频条、DOCK\透明栏、巨应壁纸3
 
 
 
@@ -113,31 +113,31 @@
 
 #_============================================驱动程序==============================================
 
-驱动程序|驱动总裁| https://189.qaiu.top/x/okxqloqw |一键驱动
+驱动程序|驱动总裁|https://189.qaiu.top/x/okxqloqw|一键驱动
 
-驱动程序|驱动大师|https://189.qaiu.top/x/uavwlxap |360驱动大师
+驱动程序|驱动大师|https://189.qaiu.top/x/uavwlxap|360驱动大师
 
 驱动程序|驱动精灵|https://189.qaiu.top/x/okxqloqw|驱动精灵
 
-驱动程序|N卡驱动合集零度|https://189.qaiu.top/x/ijxziqog |N卡驱动合集零度
+驱动程序|N卡驱动合集零度|https://189.qaiu.top/x/ijxziqog|N卡驱动合集零度
 
-驱动程序|AMD显卡驱动|https://189.qaiu.top/x/wxemqckj |AMD显卡驱动
+驱动程序|AMD显卡驱动|https://189.qaiu.top/x/wxemqckj|AMD显卡驱动
 
 驱动程序|N卡控制面板安装包|https://lz.qaiu.top/parser?url=https://share.feijipan.com/s/97xwtKpn|N卡控制面板安装包
 
-驱动程序|显卡驱动DDU卸载|https://189.qaiu.top/x/ihmtkiva |显卡驱动DDU卸载
+驱动程序|显卡驱动DDU卸载|https://189.qaiu.top/x/ihmtkiva|显卡驱动DDU卸载
 
-驱动程序|显卡工具箱|https://189.qaiu.top/x/dhkgxrvr |显卡驱动卸载安装，一键配置
+驱动程序|显卡工具箱|https://189.qaiu.top/x/dhkgxrvr|显卡驱动卸载安装，一键配置
 
-驱动程序|显卡驱动升级助手|	https://189.qaiu.top/x/zhmhtayg
+驱动程序|显卡驱动升级助手|https://189.qaiu.top/x/zhmhtayg|
 
 驱动程序|GCC|https://189.qaiu.top/x/mxcdfqgk|技嘉灯控
 
-驱动程序|铭瑄Sync|https://189.qaiu.top/x/hcghxpwt |铭瑄Sync
+驱动程序|铭瑄Sync|https://189.qaiu.top/x/hcghxpwt|铭瑄Sync
 
 瓦尔基里Myth.cool.exe}|https://189.qaiu.top/x/aecvqlxi|瓦尔基里Myth.cool
 
-驱动程序|微星MSI|https://189.qaiu.top/x/edoopxgl |Center_2.0.75.0.exe
+驱动程序|微星MSI|https://189.qaiu.top/x/edoopxgl|Center_2.0.75.0.exe
 
 驱动程序|瓦尔基里Myth.cool|https://189.qaiu.top/x/aecvqlxi|瓦尔基里Myth.cool
 
@@ -223,7 +223,7 @@
 
 常规软件|pot player播放器|https://189.qaiu.top/x/zjtqvrzs|pot player播放器
 
-常规软件|2345看图王V13.4|https://189.qaiu.top/x/qvakckkl
+常规软件|2345看图王V13.4|https://189.qaiu.top/x/qvakckkl|多功能看图软件
 
 常规软件|图吧工具箱202601绿色版|https://189.qaiu.top/x/mfmdcyml|图吧工具箱202601绿色版
 
@@ -239,5 +239,4 @@
 
 常规软件|软件下载工具箱|https://189.qaiu.top/x/jigeiyef2| 常用软件下载工具箱
 
-常规软件|装机工具箱|https://189.qaiu.top/x/iqjcfips |装机工具箱
-
+常规软件|装机工具箱|https://189.qaiu.top/x/iqjcfips|装机工具箱
